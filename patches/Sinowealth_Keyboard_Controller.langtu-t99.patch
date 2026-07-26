@@ -1,0 +1,15 @@
+diff --git a/Plugins/Sinowealth/Sinowealth_Keyboard_Controller.js b/Plugins/Sinowealth/Sinowealth_Keyboard_Controller.js
+--- a/Plugins/Sinowealth/Sinowealth_Keyboard_Controller.js
++++ b/Plugins/Sinowealth/Sinowealth_Keyboard_Controller.js
+@@ -194,6 +194,11 @@ export class deviceLibrary {
+ 				image: "https://assets.signalrgb.com/devices/brands/aula/keyboards/f99.png",
+ 				layout:	"F99"
+ 			},
++			173: {
++				name: "LANGTU T99",
++				image: "https://assets.signalrgb.com/devices/brands/aula/keyboards/f99.png",
++				layout:	"F99"
++			},
+ 			88: {
+ 				name: "AULA F99 Pro",
+ 				image: "https://assets.signalrgb.com/devices/brands/aula/keyboards/f99-pro.png",
